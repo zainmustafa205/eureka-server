@@ -1,17 +1,15 @@
 server:
-  port: 8761  # Eureka ka standard port — industry convention hai
+  port: 8761
 
 spring:
   application:
-    name: eureka-server  # Is service ka naam
+    name: eureka-server
 
 eureka:
   instance:
     hostname: localhost
 
   client:
-    # Eureka Server khud ko register nahi karta apne aap mein
-    # Yeh sirf clients (baqi services) karte hain
     register-with-eureka: false
     fetch-registry: false
 
@@ -19,11 +17,8 @@ eureka:
       defaultZone: http://${eureka.instance.hostname}:${server.port}/eureka/
 
   server:
-    # Wait time kam karo development mein
-    # Production mein yeh default (180s) rakhte hain
     wait-time-in-ms-when-sync-empty: 0
 
-# Actuator — health check endpoint expose karta hai
 management:
   endpoints:
     web:
@@ -33,8 +28,7 @@ management:
     health:
       show-details: always
 
-# Logging
 logging:
   level:
-    com.netflix.eureka: WARN      # Eureka ka verbose logging band
-    com.netflix.discovery: WARN   # Sirf warnings dikhao
+    com.netflix.eureka: WARN
+    com.netflix.discovery: WARN
