@@ -10,7 +10,7 @@ Service Discovery and Registry for the E-Commerce Microservices system — the c
 
 Without Eureka, every service would need hardcoded URLs to communicate with others. With Eureka, services register by name and discover each other dynamically — no hardcoded IPs, no manual configuration, no broken links when a service restarts or moves.
 
-> This service is part of a larger system. See the [main project README](#) for the full architecture and links to all repositories.
+> This service is part of a larger system. See the [main project README](https://github.com/zainmustafa205/ecommerce-microservices) for the full architecture and links to all repositories.
 
 ### Part of the E-Commerce Microservices Ecosystem
 
